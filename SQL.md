@@ -55,7 +55,7 @@
 
 > Możemy go napisać przy pomocy **ROW_NUMBER**
 
-## Kolejność wywoływania zadań?
+## Kolejność wywoływania działań?
 >Taka jak w matematyce
 
 > * **1.** Nawiasy
