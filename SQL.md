@@ -60,7 +60,7 @@
 
 > * **1.** Nawiasy
 > * **2.** Mnożenie (INTERESCT)
-> * **3.** Pozostałe, czyli (UION/EXCEPT) w kolejności lini, czyli od góry, do dołu
+> * **3.** Pozostałe, czyli (UNION/EXCEPT) w kolejności lini, czyli od góry, do dołu
 
 
 
