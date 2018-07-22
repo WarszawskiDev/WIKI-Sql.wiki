@@ -125,6 +125,6 @@ _**T-SQL** - Transact-SQL_
 ### POZOSTAŁE
 > * + , – , * , / – dodawanie, odejmowanie, mnożenie, dzielenie
 > * || - łączenie dwu wartości tekstowych
-> * '> , >= , = , < , <= , (<> lub !=)' - róźne , ^= 
+> * '> , >= , = , < , <= , (<> lub !=) - róźne , ^= 
 
 
