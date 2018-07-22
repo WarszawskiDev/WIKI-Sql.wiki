@@ -67,7 +67,8 @@ _**T-SQL** - Transact-SQL_
 
 # Słówka kluczowe
 ### HAVING
-> Został dodany do sqla, gdyż WHERE nie może być używany z funkcjami agregującymi
+> * Został dodany do sqla, gdyż WHERE nie może być używany z funkcjami agregującymi
+> * W 90% przypadków sprawdza się używanie HEAVING po GROUP BY, a WHERE przed
 
 ### DISTINCT
 > Wybiera wartości bez powtórzeń
@@ -90,7 +91,17 @@ _**T-SQL** - Transact-SQL_
 ### SUM()
 > Zwraca sumę kolumn numerycznych
 
+### COALESCE(someValue, alternateValue)/IFNULL(someValue, alternateValue)
+> Zwraca wartość alternateValue jeżeli someValue jest NULL
 
+### ISNULL(someValue, alternateValue)
+> Zwraca wartość alternateValue jak someValue jest NULL
+
+### COALESCE()
+> Zwraca sumę kolumn numerycznych
+
+### NVL()
+> Zwraca sumę kolumn numerycznych
 
 # Joiny
 
