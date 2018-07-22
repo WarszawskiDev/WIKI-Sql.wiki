@@ -191,3 +191,6 @@ _**T-SQL** - Transact-SQL_
 
 # Typy danych
 > * https://www.w3schools.com/sql/sql_datatypes.asp
+
+# Cenne Uwagi
+> * **NIGDY** nie porównuj w SQL nulla przy pomocy znaku **=** od tego jest **is**
