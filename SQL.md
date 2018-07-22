@@ -1,4 +1,4 @@
-_T-SQL - Transact-SQL_
+_**T-SQL** - Transact-SQL_
 
 # Operacje na zbiorach
 
