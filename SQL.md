@@ -178,5 +178,5 @@ _**T-SQL** - Transact-SQL_
 > * --to jest komentarz
 > * /* to jest komentarz */
 
-# TYPY DANYCH
+# Typy danych
 > * https://www.w3schools.com/sql/sql_datatypes.asp
