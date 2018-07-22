@@ -1,3 +1,5 @@
+_T-SQL - Transact-SQL_
+
 # Operacje na zbiorach
 
 ### UNION
