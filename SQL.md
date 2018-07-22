@@ -37,7 +37,7 @@
 > * EXCEPT
 > * SELECT text as opis, getdate(), kontakt as email
 
-###EXCEPT ALL
+### EXCEPT ALL
 > **!!! SQL Server nie posiada metody EXCEPT ALL !!! ale da się ją dopisać**
 > * Działa on tak, że jak mamy dwa zbiory i w pierwszym jest 3 duplikaty a w drugim 2, to zostawi tylko jedem element. No a jak w pierwszym jest 5 a w drugim 2, to zostawi 3 elementy
 
