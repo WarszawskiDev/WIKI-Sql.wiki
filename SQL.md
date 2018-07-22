@@ -64,3 +64,34 @@
 
 
 
+# Joiny
+
+### INNER JOIN?
+> * Jak nie określimy typu joina, to brany jest z domysłu
+> * Bierze tylko te rekordy, które występują w obydwu tabelach
+
+### LEFT JOIN?
+> * bierze wszystkie rekordy z tabeli po lewo i do nich wyświetla te z prawej
+> * jak nie znajdzie rekordów w prawej tabeli odpowiednich dla tych z lewe, to wyświetli **NULL**
+
+### RIGHT JOIN?
+> * tak jak LEFT JOIN, tylko w drugą stronę
+> * bierze wszystkie rekordy z tabeli po prawo i do nich wyświetla te z lewej
+> * jak nie znajdzie rekordów w lewej tabeli odpowiednich dla tych z prawej, to wyświetli **NULL**
+
+### FULL JOIN?
+> * łączy w sobie efekt zastosowania **LEFT JONI** i **RIGHT JOIN**.
+> * najpierw łączy te same, a potem wybiera z lewej, te które nie mają pary z prawej i dopisuje nulle. Potem bierze te z prawej, które nie mają pary z lewej i dopisuje nulle
+> * ogólnie bierze wszystkie rekordy, tyle, że jak lewo/prawo brakuje dopasowania, to wrzuca nulle
+
+### CROSS JOIN?
+> * każdy rekord z każdym
+> * jak w lewe tabeli jest 5 a w prawej 10, to otrzymamy 50
+
+### SELF JOIN
+> * ciekawosta
+> * jest to łączenie klolumn w obrębie jednej tabeli
+> * Stosujemy je zawsze jak robimy prostego selecta z tabeli, tyle, że nie zapisujemy tego jawnie
+
+**OUTER** -> LEFT OUTER JOIN, RIGHT OUTER JOIN, FULL OUTER JOIN
+> * jest słówkiem opcjonalnym i czy z outer, czy bez join oznacza to samo
