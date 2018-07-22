@@ -97,3 +97,34 @@ _**T-SQL** - Transact-SQL_
 
 **OUTER** -> LEFT OUTER JOIN, RIGHT OUTER JOIN, FULL OUTER JOIN
 > * jest słówkiem opcjonalnym i czy z outer, czy bez join oznacza to samo
+
+
+# Operatory
+### Logiczne
+> * ALL	- jak wszystkie spałniają warunek
+> * AND - i
+> * ANY/SOME - jak którykolwiek spełnia warunek
+> * EXISTS - jak subquery zwróci jeden lub więcej rekordów
+> * OR - lub
+> * LIKE - jeżeli maczuje wzorzec
+> * IN - przynależność elementu do zbioru (WHERE `id` IN (1,2,3,4,5))
+> * BETWEEN - przynależność elementu do danego przedziału (WHERE `id` BETWEEN 1 AND 5)
+> * NOT - zaprzeczenie. Można łączyć ze wszystkimi powyższymi
+
+### PRZESZUKIWANIE CIĄGU ZNAKÓW
+> * symbol “%” – dowolna liczba znaków
+> * symbol “_” – zstępuje jeden dowolny znak
+> * zakres [a-z] dowlony znak od a do z
+> * zakres [abc] a lub b lub c
+> * zakres [^a-g]  nie jest znakiem z zakresu a-g
+> * zakres [^abc] nie jest ani a ani b ani c
+
+> * wyrażenie LIKE '_[ab]_[^cde]%[g-z]' oznacza, że na początku dowolny znak, potem a lub b, potem znowu dowolny potem inny niż c,d,e potem dowolny ciąg i kończący znak z zakresu g-z
+
+
+### POZOSTAŁE
+> * + , – , * , / – dodawanie, odejmowanie, mnożenie, dzielenie
+> * || - łączenie dwu wartości tekstowych
+> * > , >= , = , < , <= , (<> lub !=) - róźne , ^= 
+
+
