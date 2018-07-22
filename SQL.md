@@ -128,3 +128,5 @@ _**T-SQL** - Transact-SQL_
 > * '> , >= , = , < , <= , (<> lub !=) - róźne , ^= 
 
 
+### TYPY DANYCH
+> * https://www.w3schools.com/sql/sql_datatypes.asp
