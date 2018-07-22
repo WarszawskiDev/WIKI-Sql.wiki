@@ -65,6 +65,32 @@ _**T-SQL** - Transact-SQL_
 > * **3.** Pozostałe, czyli (UNION/EXCEPT) w kolejności lini, czyli od góry, do dołu
 
 
+# Słówka kluczowe
+### HAVING
+> Został dodany do sqla, gdyż WHERE nie może być używany z funkcjami agregującymi
+
+### DISTINCT
+> Wybiera wartości bez powtórzeń
+
+### IS
+> * Sprawdza, czy coś jest danego typu
+> * Najczęściej stosowane do **IS NULL**
+
+### AS
+> Nadaje alias na nazwę np. kolumny
+
+# Funkcje
+
+### COUNT()
+> Zwraca liczbę wierszy pełniającą zadane kryteria
+
+### AVG()
+> Zwraca średnią wartość kolumn numerycznych
+
+### SUM()
+> Zwraca sumę kolumn numerycznych
+
+
 
 # Joiny
 
@@ -91,9 +117,8 @@ _**T-SQL** - Transact-SQL_
 > * jak w lewe tabeli jest 5 a w prawej 10, to otrzymamy 50
 
 ### SELF JOIN
-> * ciekawosta
 > * jest to łączenie klolumn w obrębie jednej tabeli
-> * Stosujemy je zawsze jak robimy prostego selecta z tabeli, tyle, że nie zapisujemy tego jawnie
+> * możemy robić where w przypadku tej samej tabeli robiąc dwa różne FROM. Np. do znalezienie użytkowników z tym samym miastem
 
 **OUTER** -> LEFT OUTER JOIN, RIGHT OUTER JOIN, FULL OUTER JOIN
 > * jest słówkiem opcjonalnym i czy z outer, czy bez join oznacza to samo
@@ -101,15 +126,26 @@ _**T-SQL** - Transact-SQL_
 
 # Operatory
 ### Logiczne
-> * ALL	- jak wszystkie spałniają warunek
-> * AND - i
-> * ANY/SOME - jak którykolwiek spełnia warunek
-> * EXISTS - jak subquery zwróci jeden lub więcej rekordów
-> * OR - lub
-> * LIKE - jeżeli maczuje wzorzec
-> * IN - przynależność elementu do zbioru (WHERE `id` IN (1,2,3,4,5))
-> * BETWEEN - przynależność elementu do danego przedziału (WHERE `id` BETWEEN 1 AND 5)
-> * NOT - zaprzeczenie. Można łączyć ze wszystkimi powyższymi
+> * **ALL** - jak wszystkie spałniają warunek
+> * WHERE column_name operator ALL (SELECT column_name FROM table_name WHERE condition);
+
+> * **AND** - i
+
+> * **ANY/SOME** - jak którykolwiek spełnia warunek
+> * WHERE column_name operator ANY (SELECT column_name FROM table_name WHERE condition);
+
+> * **EXISTS** - jak subquery zwróci jeden lub więcej rekordów 
+> * (WHERE EXISTS (SELECT ProductName FROM Products WHERE SupplierId = Suppliers.supplierId AND Price < 20);)
+
+> * **OR** - lub
+> * **LIKE** - jeżeli maczuje wzorzec
+> * **IN** - przynależność elementu do zbioru (WHERE `id` IN (1,2,3,4,5))
+
+> * **BETWEEN** - przynależność elementu do danego przedziału (numbers, text, or dates)
+> * between działa <= x >=. wybiera również wartości początkowe i końcowe zakresu
+> * (WHERE `id` BETWEEN 1 AND 5)
+
+> * **NOT** - zaprzeczenie. Można łączyć ze wszystkimi powyższymi
 
 ### PRZESZUKIWANIE CIĄGU ZNAKÓW
 > * symbol “%” – dowolna liczba znaków
@@ -127,6 +163,9 @@ _**T-SQL** - Transact-SQL_
 > * || - łączenie dwu wartości tekstowych
 > * '> , >= , = , < , <= , (<> lub !=) - róźne , ^= 
 
+# Komentarze
+> * --to jest komentarz
+> * /* to jest komentarz */
 
-### TYPY DANYCH
+# TYPY DANYCH
 > * https://www.w3schools.com/sql/sql_datatypes.asp
