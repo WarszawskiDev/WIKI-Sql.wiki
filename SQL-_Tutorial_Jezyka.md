@@ -174,6 +174,17 @@ _**T-SQL** - Transact-SQL_
 > * || - łączenie dwu wartości tekstowych
 > * '> , >= , = , < , <= , (<> lub !=) - róźne , ^= 
 
+# INSTRUKCJA SWITCH W SQ:
+> **CASE**
+ 
+> --SELECT imie, nazwisko, wiek,
+> --CASE
+> -----WHEN wiek < 30 THEN 'Młodszy developer'
+> -----WHEN wiek > 30 THEN 'Starszy developer'
+> -----ELSE 'Pracownik ma 30 lat'
+> --END
+> --FROM pracownicy;
+
 # Komentarze
 > * --to jest komentarz
 > * /* to jest komentarz */
