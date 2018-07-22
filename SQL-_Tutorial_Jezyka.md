@@ -193,4 +193,5 @@ _**T-SQL** - Transact-SQL_
 > * https://www.w3schools.com/sql/sql_datatypes.asp
 
 # Cenne Uwagi
-> * **NIGDY** nie porównuj w SQL nulla przy pomocy znaku **=** od tego jest **is**
+> * **NIGDY** nie porównuj w SQL nulla przy pomocy znaku **=** od tego jest **is**. Dzieje się tak, bo NULL w SQL reprezentuje wartość nieznaną. Jak nie znasz wartości, to do czego byś nie porównał wynikiem będzie **=**.
+> * Tak samo jak porównujesz wartości, w których może wystąpić **NULL**. Zawsze zabezpiecz się na wypadek jego wystąpienia przy pomocy **AND IS NOT NULL** lub coś podobnego
