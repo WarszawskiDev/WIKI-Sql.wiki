@@ -12,6 +12,7 @@
 > * **DEFAULT** - ustawia domyślną wartość dla kolumny, jak przekazywany jest null
 > * **INDEX** - Używany do przyśpieszania wpisywania i odczytywania danych z tabeli
 > Indexy zakłądaj tylko na kolumny, które są często przeszukiwane, bo zapisywanie danych do tabeli z indexami trwa dłużej niż do tabeli bez, bo muszą zostać też przebudowane indexy
+***
 
 ### AUTOINCREMENT
 > Możemy ustawić, żeby jakaś wartość rosła z każdym kolejnym rekordem o określoną liczbę. Np, Id o 5 a nie jak domyślnie o 1
@@ -28,3 +29,11 @@
 > * DATETIME - format: YYYY-MM-DD HH:MI:SS
 > * SMALLDATETIME - format: YYYY-MM-DD HH:MI:SS
 > * TIMESTAMP - format: a unique number
+
+# Postaci normalne
+***
+> **PIERWSZA POSTAĆ**
+> * - tabela opisuje jeden obiekt
+> * -
+> * -
+> * -
