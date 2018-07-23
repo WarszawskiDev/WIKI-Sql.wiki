@@ -34,6 +34,7 @@
 ***
 > **PIERWSZA POSTAĆ**
 > tabela opisuje jeden obiekt
+
 > *
 > *
 > *
