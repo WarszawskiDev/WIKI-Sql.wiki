@@ -181,9 +181,10 @@ _**T-SQL** - Transact-SQL_
 > * || - łączenie dwu wartości tekstowych
 > * '> , >= , = , < , <= , (<> lub !=) - róźne , ^= 
 
-# DELETE vs TRUNCATE
+# DELETE vs TRUNCATE vs DROP
 > * **truncate** - nie tworzy danych, które pozwoliłyby na rollback per wiersz, a chyba jedynie per tabela, albo wcale, chyba, że rollback będziemy tworzyli w tym samym zapytaniu w obrębie tej samej transakcji. Jest dużo szybsze. Nie może mieć WHERE. Wywala wszystkie rekordy
 > * **delete** - usuwa wiersz po wierszu i loguje usuwanie wiersz po wierszu. Jest bezpieczniejsze, przywracalne i wolniejsz. Może usuwać wiersz po wierszu. Można używac w nim klausuli WHERE
+> * **DROP** - wywala tabelę. Nie tworzy logów, nie da się zrobić roll back na dropie
 
 # INSTRUKCJA SWITCH W SQL:
 > **CASE**
@@ -195,6 +196,12 @@ _**T-SQL** - Transact-SQL_
 > * -----ELSE 'Pracownik ma 30 lat'
 > * --END
 > * --FROM pracownicy;
+
+# Funkcje wbudowane
+> * -----
+> * -----
+> * -----
+> * -----
 
 # Komentarze
 > * --to jest komentarz
