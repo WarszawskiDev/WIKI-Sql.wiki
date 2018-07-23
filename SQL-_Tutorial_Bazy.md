@@ -3,7 +3,7 @@
 > * Ustala reguły dla danych w tabeli
 > * Można go zakładać na kolumnę lub na całą tabelę
 
-### Typy
+### Typy Constraints
 > * **NOT NULL** - nie może być null
 > * **UNIQUE** - każda wartość inna
 > * **PRIMARY KEY** - kombinacja NOT NULL i UNIQUE
@@ -98,5 +98,15 @@
 ### Views and materialiedViews
 > * **Widok** - jest to wirtualna tabela zawierająca dane taki podzbiór danych z tabeli/wielu tabel
 > * **Materialised View** - jest to rozszerzenie widoku o trzymanie go jako tabelę. Dzięki czemu nie musi być przebudowywany w pełni za każdym razem/zapytaniem. Buduje się trochę na podstawie danych z logów, dlatego działa szybciej. Można ustawić mu interwał co jaki ma się przebudowywać. Fajny do raportów np. dziennych.
+
+### Trigger
+> * SQL server posiada takie triggery, że jak w jednej tabeli coś się zmieni, to wywoływany jest trigger i wykonuje on akcję na innej tabeli
+
+###  User defined functions
+> * Jak mamy jakieś działania, które powtarzamy, to możemy sobie napisać swoją własną funkcję i jej najzwyczajniej w świecie używać
+
+###  types of User defined functions
+> * **Scalar Functions** - zwracają unit, np inta, varchara
+> * **Scalar Functions** - zwracają unit, np inta, varchara
 
 # Transakcyjność SQL
