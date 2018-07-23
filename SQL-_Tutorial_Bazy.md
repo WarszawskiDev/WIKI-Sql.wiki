@@ -32,9 +32,67 @@
 
 # Postaci normalne
 ***
-> **PIERWSZA POSTAĆ**
-> tabela opisuje jeden obiekt
+> **Skutki stosowania postaci normalnych
+> * mniejsza liczba danych
+> * łatwiejsza edycja obiektów (łatwiejsz zarządzanie bazą)
+> * czasami spowalnia szybkość wywoływania zapytań, ale czasami też przyśpiesza (im więcej joinów, tym wolniej)
+> * bardziej efektywne składowanie tabel na dysku
+> * lepsze zarządzanie transakcjami (szybsze updatey, mniej blokad)
 
+> **PIERWSZA POSTAĆ NORMALNA**
+> * każde pole przechowuje jedną informację
+> * wartości atrybutów są elementarne (atomowe, niepodzielne) – każda kolumna jest wartością skalarną (atomową), a nie macierzą lub listą czy też czymkolwiek, co posiada własną strukturę
+> * nie zawiera kolekcji (powtarzających się grup informacji)
+> * kolejność wierszy może być dowolna (znaczenie danych nie zależy od kolejności wierszy)
+> * jest zdefiniowany klucz relacji (klucz główny - unikalny)
+> * Wszystkie atrybuty niekluczowe są w zależności funkcyjnej od klucza
+
+> **DRUGA POSTAĆ NORAMALNA**
+> * baza jest w pierwszej postaci normalnej i
+> * każda tabela powinna przechowywać dane dotyczące tylko konkretnej klasy obiektów (dane o kliencie i zamówieniu w różnych kolumnach)
+> * kolumny opisujące inne obiekty, powinny trafić do właściwych encji (tabel) w których te obiekty będziemy przechowywać.
+
+> **TRZECIA POSTAĆ NORAMALNA**
+> * kolumna informacyjna nie należąca do klucza nie zależy też od innej kolumny informacyjnej
+> * czyli jak masz np tabelę gdzie jest id zamówienia, cena przedmiotu, ilość przedmiotów i łączna wartość, to łączną wartość można wywalić, bo zależy od dwóch innych kolumn informacyjnych
+> * czasami łamiemy tą zasadę, jak mamy np. skomplikowane/trudne wyliczenia zajmujące dużo czasu
+
+> **TRZECIA I PÓŁ POSTAĆ NORMALNA**
+> * Dane w 
 > *
-> *
-> *
+
+> **CZWARTA POSTAĆ NORAMLNA**
+> * raczej już czysta teoria
+> * 
+
+> **PIĄTA POSTAĆ NORAMLNA**
+> * czysta teoria
+
+# Indexy**
+> **Czym jest index?** Indeks jest specjalną strukturą danych wprowadzoną w celu zwiększenia prędkości wykonywania operacji na tabeli. Indeks w bazie danych jest odpowiednikiem spisu treści w książce
+
+> **Podział ze względu na liczbę wskazań**
+> * **Indeks gęsty** (dense) – zawiera wpis dla każdej wartości klucza wyszukiwania, czyli dla każdego rekordu
+> * **Indeks rzadki** (sparse) – posiada wpis jedynie dla niektórych wartości wyszukiwania (np. bloków)
+
+> **Rodzaje indexów**
+
+> * **PRIMARY KEY**
+> * Domyślnie jest to CLUSTERED index na tabeli. W momencie tworzenia tabeli klucza PRIMARY INDEX jest jedynym CLUSTERED indexem, bo po nim są sortowane dane w bazie
+> * Możemy zdjąć CLUSTERED z primary ręcznie i zrobić CLUSTERED na innej kolumnie. Wtedy nie będzie ona sortowana po primary, a po tym nowym clustered
+> * Primary jest identyfikatorem każdego wiersza w tabeli. Nie może być pusty ani powtarzalny
+> * Służy do wiązania dwóch tabel
+
+> * **CLUSTERED**
+> * Tabela jest domyślnie posortowana na podstawie tego indexu
+> * Indeks zgrupowany przetrzymuje fizycznie w swojej strukturze (drzewiastej) posortowane po kolumnie/kolumnach, rekordy w danej tabeli
+> * Możemy to porównać do książki telefonicznej (posortowana po nazwisku a następnie po imieniu odbiorcy)
+> * każda tabela może posiadać maksymalnie jeden indeks zgrupowany, bo nie istnieje możliwość posortowania tabeli w dwóch różnych formach (fizycznie nie możliwe)
+
+> * **NONCLUSTERED**
+> * nie przetrzymuje fizyczne danych tabeli, a jedynie wskaźniki do nich
+> * nie jest integralną częścią tabeli
+> * dane w tabeli nie muszą być posortowane, ponieważ posortowany jest sam indeks, a wskaźniki i tak wskażą odpowiednie wiersze
+> * można go porównać do spisu treści w książce. Rozdziały na spisie są posortowane, ale wskazują numer strony w książce, a nie samą treść stron/rozdziałów
+
+# Transakcyjność SQL
