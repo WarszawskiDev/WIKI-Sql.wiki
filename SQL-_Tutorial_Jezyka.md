@@ -182,8 +182,8 @@ _**T-SQL** - Transact-SQL_
 > * '> , >= , = , < , <= , (<> lub !=) - róźne , ^= 
 
 # DELETE vs TRUNCATE
-> * **truncate** - nie tworzy danych, które pozwoliłyby na rollback per wiersz, a chyba jedynie per tabela, albo wcale, chyba, że rollback będziemy tworzyli w tym samym zapytaniu w obrębie tej samej transakcji. Jest dużo szybsze
-> * **delete** - usuwa wiersz po wierszu i loguje usuwanie wiersz po wierszu. Jest bezpieczniejsze, przywracalne i wolniejsz
+> * **truncate** - nie tworzy danych, które pozwoliłyby na rollback per wiersz, a chyba jedynie per tabela, albo wcale, chyba, że rollback będziemy tworzyli w tym samym zapytaniu w obrębie tej samej transakcji. Jest dużo szybsze. Nie może mieć WHERE. Wywala wszystkie rekordy
+> * **delete** - usuwa wiersz po wierszu i loguje usuwanie wiersz po wierszu. Jest bezpieczniejsze, przywracalne i wolniejsz. Może usuwać wiersz po wierszu. Można używac w nim klausuli WHERE
 
 # INSTRUKCJA SWITCH W SQL:
 > **CASE**
