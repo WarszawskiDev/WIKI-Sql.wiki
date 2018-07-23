@@ -129,6 +129,8 @@ _**T-SQL** - Transact-SQL_
 > * domyślny, kiedy nie ma WHERE i robimy po prostu select * from user, order
 
 ### SELF JOIN
+> * pojęcie czysto reoretyczne
+> * oznacza stosowanie joinów w obrębie tej samej tabeli
 > * jest to łączenie klolumn w obrębie jednej tabeli
 > * możemy robić where w przypadku tej samej tabeli robiąc dwa różne FROM. Np. do znalezienie użytkowników z tym samym miastem
 
