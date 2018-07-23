@@ -68,7 +68,7 @@
 > **PIĄTA POSTAĆ NORAMLNA**
 > * czysta teoria
 
-# Indexy**
+# Indexy
 > **Czym jest index?** Indeks jest specjalną strukturą danych wprowadzoną w celu zwiększenia prędkości wykonywania operacji na tabeli. Indeks w bazie danych jest odpowiednikiem spisu treści w książce
 
 > **Podział ze względu na liczbę wskazań**
