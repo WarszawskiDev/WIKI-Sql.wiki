@@ -105,8 +105,72 @@
 ###  User defined functions
 > * Jak mamy jakieś działania, które powtarzamy, to możemy sobie napisać swoją własną funkcję i jej najzwyczajniej w świecie używać
 
-###  types of User defined functions
+### funkcja kontra procedura składowana
+> * **Funkcja**
+> * musi mieć conajmniej jeden parametr
+> * musi zwracać wartość
+> * nie może niczego zmieniać. Nie może dodawać, usuwać ani midyfikować danych w tabelach
+
+> * **Procedura**
+> * nie musi mieć parametrów
+> * nie musi zwracać wartość
+> * może zmieniać tabele. Może dodawać, usuwać, midyfikować dane w tabelach
+
+###  Types of User defined functions
 > * **Scalar Functions** - zwracają unit, np inta, varchara
-> * **Scalar Functions** - zwracają unit, np inta, varchara
+> * **Inline Table valued functions** - zwracają tabelę jako result
+> * **Multi statement valued functions** - zwracają tabelę jako result
+
+### czym jest CLAUSE
+> * Where
+> * Having
+
+### Collation
+> * są to te wszystkie kody ASCII ich pochodne typu UTF-8 itp. itd.
+
+### Typy collation sensitive
+> * Case Sensitivity – A and a and B and b.
+> * Accent Sensitivity - ą, ę, umlut itp. itd.
+> * Kana Sensitivity – Japanese Kana characters
+> * Width Sensitivity – Single byte character and double byte character
 
 # Transakcyjność SQL
+
+### Czym jest transakcja?
+> * umozliwia współbieżny dostęp do zawartości bazy danych, dostarczając niezbędnych mechanizmów synchronizacji
+> * integruje kilka operacji w jedną niepodzielną całość
+> * albo się wykona wszystko, a jak nie wykona się wszystko, to całość zostanie wycofana
+
+### Własne transakcje
+ możemy sami pisać transakcje. Możemy przy nich pomagać sobie blokiem Try---catch i to co robimy wrzucać w TRY, a w CATCH wrzucić rollback na wypadek niepowodzenia
+
+### Blokady
+> * Dla zapobiegania konfliktom używa się wewnętrznie blokowania dostępu do elementów danych używanych przez transakcję
+
+### Rodzaje blokad
+> * cała baza danych
+> * pojedyncza relacja
+> * blok wierszy
+> * pojedynczy wiersz
+
+### Rodzaje transakcji
+> * Bezpośrednie (direct)
+> * Konwersacyjne — kilkakrotna wymiana informacji klient/serwer
+> * Wiązane (chained) – wymagają przechowywania kontekstu
+> * Zagnieżdżone
+> * Długotrwałe
+> * Kolejkowane – wykonywane z opóźnieniem, np. w celu grupowania
+
+### Poziomy izolacji transakcji
+> Jak ustawiać: **SET TRANSACTION ISOLATION LEVEL
+    [READ COMMITTED | SERIALIZABLE];**
+
+> Poziom izolacji opisuje tylko, jak dana transakcja chce widzieć bazę danych (nie dotyczy więc bezpośrednio innych transakcji)
+
+> * **Poziomy**
+> * **serializable (szeregowalne)** - wyniki współbieżnie realizowanych zapytań muszą być identyczne z wynikami tych samych zapytań realizowanych szeregowo (pełna izolacja)
+> * **read committed** – transakcja może odczytywać tylko wiersze zapisane
+> * **read uncommitted** – jedna transakcja może odczytywać wiersze, na których działają inne transakcje (najniższy poziom izolacji)
+> * **repeatable read** – transakcja nie może czytać ani zapisywać na wierszach odczytywanych lub zapisywanych w innej transakcji
+
+> * MSSQL ma chyba tylko serializable i read committed
