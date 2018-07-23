@@ -174,7 +174,11 @@ _**T-SQL** - Transact-SQL_
 > * || - łączenie dwu wartości tekstowych
 > * '> , >= , = , < , <= , (<> lub !=) - róźne , ^= 
 
-# INSTRUKCJA SWITCH W SQ:
+# DELETE vs TRUNCATE
+> * **truncate** - nie tworzy danych, które pozwoliłyby na rollback per wiersz, a chyba jedynie per tabela, albo wcale, chyba, że rollback będziemy tworzyli w tym samym zapytaniu w obrębie tej samej transakcji. Jest dużo szybsze
+> * **delete** - usuwa wiersz po wierszu i loguje usuwanie wiersz po wierszu. Jest bezpieczniejsze, przywracalne i wolniejsz
+
+# INSTRUKCJA SWITCH W SQL:
 > **CASE**
  
 > * --SELECT imie, nazwisko, wiek,
