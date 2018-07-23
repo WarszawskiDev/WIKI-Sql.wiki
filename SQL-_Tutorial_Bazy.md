@@ -105,6 +105,9 @@
 ###  User defined functions
 > * Jak mamy jakieś działania, które powtarzamy, to możemy sobie napisać swoją własną funkcję i jej najzwyczajniej w świecie używać
 
+### Sub-Query
+> Jest to wtedy, gdy w jedynm query mamy inne query. Przykładem jest gdy robimy selecta, potem robomy where Id ID (i tutaj w nawiasach jest kolejny select, którego nazywamy sub-query)
+
 ### funkcja kontra procedura składowana
 > * **Funkcja**
 > * musi mieć conajmniej jeden parametr
