@@ -33,7 +33,7 @@
 # Postaci normalne
 ***
 > **PIERWSZA POSTAĆ**
-> * - tabela opisuje jeden obiekt
+> tabela opisuje jeden obiekt
 > * -
 > * -
 > * -
