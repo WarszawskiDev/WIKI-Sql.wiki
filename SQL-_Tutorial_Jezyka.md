@@ -126,6 +126,7 @@ _**T-SQL** - Transact-SQL_
 ### CROSS JOIN?
 > * każdy rekord z każdym
 > * jak w lewe tabeli jest 5 a w prawej 10, to otrzymamy 50
+> * domyślny, kiedy nie ma WHERE i robimy po prostu select * from user, order
 
 ### SELF JOIN
 > * jest to łączenie klolumn w obrębie jednej tabeli
