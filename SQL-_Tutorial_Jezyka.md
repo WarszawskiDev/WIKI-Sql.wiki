@@ -1,4 +1,8 @@
+_**SQL** - Structured Query Language_
+> Język używany do komunikowania się z bazą danych
+
 _**T-SQL** - Transact-SQL_
+> Jest to język sql dostosowany do pracy z bazami transakcyjnymi MSSQL
 
 # Operacje na zbiorach
 
