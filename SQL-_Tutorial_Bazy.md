@@ -167,10 +167,10 @@
 
 > Poziom izolacji opisuje tylko, jak dana transakcja chce widzieć bazę danych (nie dotyczy więc bezpośrednio innych transakcji)
 
-> * **Poziomy**
+**Poziomy**
 > * **serializable (szeregowalne)** - wyniki współbieżnie realizowanych zapytań muszą być identyczne z wynikami tych samych zapytań realizowanych szeregowo (pełna izolacja)
 > * **read committed** – transakcja może odczytywać tylko wiersze zapisane
 > * **read uncommitted** – jedna transakcja może odczytywać wiersze, na których działają inne transakcje (najniższy poziom izolacji)
 > * **repeatable read** – transakcja nie może czytać ani zapisywać na wierszach odczytywanych lub zapisywanych w innej transakcji
 
-> * MSSQL ma chyba tylko serializable i read committed
+> * **MSSQL** ma chyba tylko serializable i read committed
