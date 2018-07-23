@@ -78,7 +78,7 @@
 > **Rodzaje indexów**
 
 > * **PRIMARY KEY**
-> * Domyślnie jest to CLUSTERED index na tabeli. W momencie tworzenia tabeli klucza PRIMARY INDEX jest jedynym CLUSTERED indexem, bo po nim są sortowane dane w bazie
+> * Domyślnie jest to CLUSTERED index na tabeli. W momencie tworzenia tabeli klucza UNIQUE INDEX jest jedynym CLUSTERED indexem, bo po nim są sortowane dane w bazie
 > * Możemy zdjąć CLUSTERED z primary ręcznie i zrobić CLUSTERED na innej kolumnie. Wtedy nie będzie ona sortowana po primary, a po tym nowym clustered
 > * Primary jest identyfikatorem każdego wiersza w tabeli. Nie może być pusty ani powtarzalny
 > * Służy do wiązania dwóch tabel
@@ -94,5 +94,9 @@
 > * nie jest integralną częścią tabeli
 > * dane w tabeli nie muszą być posortowane, ponieważ posortowany jest sam indeks, a wskaźniki i tak wskażą odpowiednie wiersze
 > * można go porównać do spisu treści w książce. Rozdziały na spisie są posortowane, ale wskazują numer strony w książce, a nie samą treść stron/rozdziałów
+
+### Views and materialiedViews
+> * **Widok** - jest to wirtualna tabela zawierająca dane taki podzbiór danych z tabeli/wielu tabel
+> * **Materialised View** - jest to rozszerzenie widoku o trzymanie go jako tabelę. Dzięki czemu nie musi być przebudowywany w pełni za każdym razem/zapytaniem. Buduje się trochę na podstawie danych z logów, dlatego działa szybciej. Można ustawić mu interwał co jaki ma się przebudowywać. Fajny do raportów np. dziennych.
 
 # Transakcyjność SQL
