@@ -187,6 +187,9 @@ _**T-SQL** - Transact-SQL_
 > * **delete** - usuwa wiersz po wierszu i loguje usuwanie wiersz po wierszu. Jest bezpieczniejsze, przywracalne i wolniejsz. Może usuwać wiersz po wierszu. Można używac w nim klausuli WHERE
 > * **DROP** - wywala tabelę. Nie tworzy logów, nie da się zrobić roll back na dropie
 
+# CASCADE
+> wywala dane powiązane automatycznie ze wszystkich tabel
+
 # INSTRUKCJA SWITCH W SQL:
 > **CASE**
  
